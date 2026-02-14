@@ -1,0 +1,52 @@
+{
+  "name": "sdd-kit",
+  "version": "0.1.0",
+  "description": "Spec-Driven Development Kit - Build software predictably with AI coding assistants",
+  "keywords": [
+    "sdd",
+    "spec-driven-development",
+    "ai",
+    "claude",
+    "specifications",
+    "development-workflow",
+    "ai-assisted-development"
+  ],
+  "homepage": "https://github.com/sdd-kit/sdd-kit#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sdd-kit/sdd-kit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sdd-kit/sdd-kit/issues"
+  },
+  "license": "MIT",
+  "author": "SDD Kit Contributors",
+  "main": "index.js",
+  "bin": {
+    "sdd": "./bin/sdd"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test runner configured yet\" && exit 0",
+    "lint": "shellcheck tools/**/*.sh",
+    "validate-schemas": "ajv validate -s schemas/*.json",
+    "install-skills": "bash tools/install-skills.sh",
+    "uninstall-skills": "bash tools/uninstall-skills.sh"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "ajv-cli": "^5.0.0"
+  },
+  "files": [
+    "commands/",
+    "skills/",
+    "templates/",
+    "schemas/",
+    "standards/",
+    "tools/",
+    "bin/",
+    "LICENSE",
+    "README.md"
+  ]
+}
